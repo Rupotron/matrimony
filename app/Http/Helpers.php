@@ -60,7 +60,7 @@ if (! function_exists('static_asset')) {
             return $disk->url($path);
         }
         else {
-            return app('url')->asset('public/'.$path, $secure);
+            return app('url')->asset($path, $secure);
         }
     }
 }
@@ -90,7 +90,7 @@ if (!function_exists('getFileBaseURL')) {
             return env('AWS_URL').'/';
         }
         else {
-            return getBaseURL().'public/';
+            return getBaseURL();
         }
     }
 }
